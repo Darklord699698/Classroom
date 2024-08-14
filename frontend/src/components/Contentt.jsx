@@ -4,7 +4,7 @@ import StyledButton from "./StyledButton";
 import Lottie from 'react-lottie';
 import animationData1 from '../assets/animation1.json'; // Adjust path as necessary
 
-const content = () => {
+const Contentt = () => {
   const defaultOptions = {
     loop: true,
     autoplay: true,
@@ -51,4 +51,4 @@ const content = () => {
   );
 };
 
-export default content;
+export default Contentt;
