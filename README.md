@@ -55,8 +55,6 @@ npm install
 npm start
 ```
 
-> **💡 Note:** Update the commands above if your project uses separate `frontend` and `backend` directories or environment variables (`.env`).
-
 ## 📝 Upcoming Polish / To-Do
 
 * [ ] Replace `[School Name]` placeholders on the **About** page with the actual school name.
